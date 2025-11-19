@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Portfolio développeur web">
+    <title>Mon portfolio - Développeur Web</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <ul>
+                <li><a href="#about">À propos de moi</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-content">
+            <img src="image.jpg" alt="Photo de profil" class="profile-pic">
+            <div class="intro-text">
+                <h1>Bonjour, je suis <span class="highlight">Développeur Web</span></h1>
+                <p>Passionné par la création de sites web modernes et performants.</p>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="about" id="about">
+            <h2>À propos de moi</h2>
+            <p>Je suis un développeur web étudiant, motivé et créatif, spécialisé dans la conception de sites web responsives et interactifs. J'aime apprendre de nouvelles technologies et relever des défis.</p>
+        </section>
+        <section class="skills" id="skills">
+            <h2>Compétences</h2>
+            <ul class="skills-list">
+                <li>
+                    HTML5
+                    <div class="skill-logo">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5 logo">
+                    </div>
+                </li>
+                <li>
+                    CSS3
+                    <div class="skill-logo">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3 logo">
+                    </div>
+                </li>
+                <li>
+                    JavaScript
+                    <div class="skill-logo">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript logo">
+                    </div>
+                </li>
+                <li>
+                    Node.js
+                    <div class="skill-logo">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js logo">
+                    </div>
+                </li>
+                <li>
+                    Git & GitHub
+                    <div class="skill-logo">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git logo">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub logo" style="background:#fff; border-radius:8px; margin-left:6px;">
+                    </div>
+                </li>
+            </ul>
+        </section>
+        <section class="projects" id="projects">
+            <h2>Projets</h2>
+            <div class="project-list">
+                <div class="project">
+                    <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=200&q=80" alt="Site vitrine" class="project-img">
+                    <h3>Site vitrine</h3>
+                    <p>Création d'un site vitrine pour une petite entreprise locale.</p>
+                </div>
+                <div class="project">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3064/3064197.png" alt="Générateur de mot de passe" class="project-img">
+                    <h3>Generateur de mot de pass</h3>
+                    <p>Application pour générer des mots de passe sécurisés.</p>
+                </div>
+                <div class="project">
+                    <img src="logo.png" alt="Yewtain logo" class="project-img">
+                    <h3>Projet Reseau sociaux</h3>
+                    <p>Développement d’un site web de reseau social yewtain.</p>
+                </div>
+                <div class="project">
+                    <img src="projet.jpg" alt="logo projet" class="project-logo" width="150" height="150">
+                    <h3>Projet de soutenance</h3>
+                    <p>Developpement d'un site web dynamique pour l'ONG APUDEP.</p>
+                </div>
+            </div>
+        </section>
+        <section class="contact" id="contact">
+            <h2>Contact</h2>
+            <p>Vous pouvez me contacter à l'adresse : <a href="mailto:email@example.com">elhadjtidianediallo504@gmail.com</a></p>
+            <div class="contact-flex" style="justify-content: center;">
+                <form class="contact-form" action="#" method="post" autocomplete="off">
+                    <div class="form-group">
+                        <label for="name">Nom</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-send">Envoyer</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-links">
+            <a href="https://facebook.com/" target="_blank" title="Facebook">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/facebook/facebook-original.svg" alt="Facebook" class="footer-icon">
+            </a>
+            <a href="https://github.com/" target="_blank" title="GitHub">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" class="footer-icon">
+            </a>
+        </div>
+        <p class="copyright">&copy; 2025 Mon Portfolio - Développeur Web</p>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
